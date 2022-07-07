@@ -1,5 +1,5 @@
 Home
 Properties
-check_timer
+"check_timer":https://github.com/expandmade-tb/Formbuilder/wiki/check_timer
 
 Methods
