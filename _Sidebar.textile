@@ -1,3 +1,5 @@
 Home
-Properies
+Properties
+check_timer
+
 Methods
