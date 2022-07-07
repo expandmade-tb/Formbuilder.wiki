@@ -1,4 +1,4 @@
-"Home":https://github.com/expandmade-tb/Formbuilder/wiki
-Properties
-"check_timer":https://github.com/expandmade-tb/Formbuilder/wiki/check_timer
-Methods
+"*Home*":https://github.com/expandmade-tb/Formbuilder/wiki 
+*Properties* 
+"check_timer":https://github.com/expandmade-tb/Formbuilder/wiki/check_timer 
+*Methods* 
