@@ -1,4 +1,3 @@
-Properties
+A lightweihgt php form builder to quickly generate and validate html forms using Bootstrap 5. Other CSS frameworks can easily be adapted. Internationalization is supported and the library is independent from other PHP frameworks.
 
-Methods
 
